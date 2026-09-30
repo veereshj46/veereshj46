@@ -9,7 +9,7 @@
 
 - 🤝 I’m looking for help with **Data structure and problem solving**
 
-- 📫 How to reach me **veereshjagashetty6@gmail.com**
+- 📫 How to reach me **Veereshjagashetty6@gmail.com**
 
 
 <p align="left">
