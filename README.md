@@ -50,14 +50,16 @@ Passionate about programming, problem-solving, software development, and explori
 
 ## GitHub Statistics
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=veereshj46&show_icons=true&theme=tokyonight" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=veereshj46&show_icons=true&include_all_commits=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veereshj46&layout=compact&theme=tokyonight" width="48%" />
 </p>
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veereshj46&layout=compact&theme=tokyonight" />
-</p>
+### Contribution Streak
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=veereshj46&theme=tokyonight" width="70%" />
+</p>
 ---
 
 ### Let's Connect & Build Something Amazing!
