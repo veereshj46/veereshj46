@@ -1,20 +1,67 @@
-<h1 align="center">Hi 👋, I'm Veeresh</h1>
-<h3 align="center">A passionate Python Beginner Programmer</h3>
+# Hi, I'm Veeresh
 
-- 🔭 I’m currently working on **python mini projects**
+### Aspiring Software Engineer | CSE Student
 
-- 🌱 I’m currently learning **Python,Git**
+Passionate about programming, problem-solving, software development, and exploring emerging technologies.
 
-- 👯 I’m looking to collaborate on **Beginner friendly python projects**
+- Currently working on programming and software development projects.
+- Learning Java, Python, Data Structures & Algorithms.
+- Exploring Artificial Intelligence and emerging technologies.
+- Interested in OOP, problem-solving, and backend development.
+- Open to collaborating on beginner-friendly and open-source projects.
+- Always learning, building, and improving.
 
-- 🤝 I’m looking for help with **Data structure and problem solving**
+---
 
-- 📫 How to reach me **Veereshjagashetty6@gmail.com**
+## Languages & Technologies
 
-
-<p align="left">
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,java,git,github,vscode" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## Skills & Interests
+
+- C Programming
+- Python Programming
+- Java & Object-Oriented Programming
+- Data Structures & Algorithms
+- Git and GitHub
+- Artificial Intelligence
+- Backend Development
+
+---
+
+## Featured Projects
+
+- *OOPS-Java* – Java object-oriented programming practice.
+- *Student Exam Eligibility Checker* – C project to check exam eligibility based on marks and attendance.
+- *Python Mini Projects* – Practical projects to improve programming logic.
+
+---
+
+## Current Goals
+
+- Strengthen Data Structures & Algorithms.
+- Build real-world projects.
+- Contribute to open-source projects.
+- Explore AI-powered applications.
+- Become a skilled Software Engineer.
+
+---
+
+## GitHub Statistics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=veereshj46&show_icons=true&theme=tokyonight" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veereshj46&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+### Let's Connect & Build Something Amazing!
+
+*Keep Learning. Keep Building. Keep Growing.*
 
