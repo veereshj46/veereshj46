@@ -26,8 +26,7 @@ Passionate about programming, problem-solving, software development, and explori
 - Java & Object-Oriented Programming
 - Data Structures & Algorithms
 - Git and GitHub
-- Artificial Intelligence
-- Backend Development
+
 
 ---
 
